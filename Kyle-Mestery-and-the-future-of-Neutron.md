@@ -36,8 +36,8 @@ K: Đã có một vài tiến triển lớn. Cả cộng đồng đã làm việ
 
 Điều đó thật tuyệt. Cộng đồng đã xích lại gần nhau hơn, và chúng ta đều  hòa vào nó, và hiện tại thì Neutron đc khuyên dùng.
 
-Tôi cũng vừa ở cuộc họp báo của OpenStack. Hiện tại đang là defcore midcycle. Cycle mà hiện tại họ đang bắt đầu cho Defcore, họ sẽ tập trung vào Neutron với nhiệm vụ là networking mặc định.</ul>
-<ul>R: Quá tuyệt!
+Tôi cũng vừa ở cuộc họp báo của OpenStack. Hiện tại đang là defcore midcycle. Cycle mà hiện tại họ đang bắt đầu cho Defcore, họ sẽ tập trung vào Neutron với nhiệm vụ là networking mặc định.
+>R: Quá tuyệt!
 
 K: Vâng. Thật tốt khi đc thấy cộng đồng chung tay và cùng làm việc với Neutron.
 
