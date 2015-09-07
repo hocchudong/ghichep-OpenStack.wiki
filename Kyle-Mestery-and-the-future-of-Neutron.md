@@ -1,5 +1,5 @@
-Bản dịch bài " kyle-mestery-and-the-future-of-neutron "
-Link gốc : https://www.rdoproject.org/forum/discussion/1035/kyle-mestery-and-the-future-of-neutron
+- Bản dịch bài " kyle-mestery-and-the-future-of-neutron "
+- Link gốc : https://www.rdoproject.org/forum/discussion/1035/kyle-mestery-and-the-future-of-neutron
 
 ====
 
