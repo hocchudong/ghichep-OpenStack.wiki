@@ -37,12 +37,12 @@ K: Đã có một vài tiến triển lớn. Cả cộng đồng đã làm việ
 Điều đó thật tuyệt. Cộng đồng đã xích lại gần nhau hơn, và chúng ta đều  hòa vào nó, và hiện tại thì Neutron đc khuyên dùng.
 
 Tôi cũng vừa ở cuộc họp báo của OpenStack. Hiện tại đang là defcore midcycle. Cycle mà hiện tại họ đang bắt đầu cho Defcore, họ sẽ tập trung vào Neutron với nhiệm vụ là networking mặc định.
->R: Quá tuyệt!
+R: Quá tuyệt!
 
 K: Vâng. Thật tốt khi đc thấy cộng đồng chung tay và cùng làm việc với Neutron.
 
 R: Dự án này mới đc 5 năm, trong vòng 5 năm tới anh nhìn thấy gì ở tương lai của Neutron.</ul>
-<ul>K: Chúng tôi nghĩ rằng chúng tôi đang tiến hóa nó trở thành một nền tảng (platform) trong tương lai- hướng đến đưa nó thành nền tảng lớp (Platform layer) ở thời điểm hiện tại. Tôi mong rằng một trong những dự án lớn về mã nguồn mở về Networking như OpenDaylight, hoặc tương tự có thể trở thành hệ thống mạng mặc định (default networking) – một thứ gì đó thật vững chắc và tuyệt vời.
+K: Chúng tôi nghĩ rằng chúng tôi đang tiến hóa nó trở thành một nền tảng (platform) trong tương lai- hướng đến đưa nó thành nền tảng lớp (Platform layer) ở thời điểm hiện tại. Tôi mong rằng một trong những dự án lớn về mã nguồn mở về Networking như OpenDaylight, hoặc tương tự có thể trở thành hệ thống mạng mặc định (default networking) – một thứ gì đó thật vững chắc và tuyệt vời.
 
 R: Đó chính là mục tiêu mà họ đề ra khi bắt đầu.
 
