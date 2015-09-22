@@ -39,7 +39,7 @@ PTL là việc làm liên quan đến vấn đề quản lý và định hướn
 
 Nếu bạn nghĩ rằng mình sẽ không có đủ thời gian trong một vài tháng tới, thì xin hãy đừng cố để trở thành một PTL. Nếu bạn nghĩ rằng sếp của mình sẽ chỉ đòi hỏi mình tập trung vào downstream, thì cũng xin đừng cố mà trở thành một PTL làm gì. Nếu bạn nghĩ bạn có ai đó tốt hơn để trở thành một PTL, thì cũng xin đứng cố theo làm gì.
 
-Điều mà tôi đang cố muốn giải thích ở đây là bạn nên ngồi xuống và nghĩ về những gì mà bạn sẽ làm trong 6 tháng tới sẽ như thế nào. Tôi tin chắc rằng bạn sẽ phải dành (không phải giành) 60% đến 70% thời gian của mình cho việc PTL, giả sử rằng project của bạn cũng phải giải quyết rất nhiều thứ.
+Điều mà tôi đang cố muốn giải thích ở đây là bạn nên ngồi xuống và nghĩ về những gì mà bạn sẽ làm trong 6 tháng tới sẽ như thế nào. Tôi tin chắc rằng bạn sẽ phải dành 60% đến 70% thời gian của mình cho việc PTL, giả sử rằng project của bạn cũng phải giải quyết rất nhiều thứ.
 Dù những điều ở trên không phải ám chỉ để nói rằng bạn không nên chạy theo một khi bạn không chắc chắn. Thực ra, tôi thà có một người PTL giỏi trong 3 tháng sau còn hơn là có một cộng đồng được dẫn dắt bởi một người không xác định được động cơ mà mình theo đuổi PTL.
 
 #### Tạo ra những PTL mới
