@@ -1,7 +1,9 @@
 Bản dịch bài: "Something about being a PTL"
+
 Link gốc:  http://blog.flaper87.org/post/something-about-being-a-ptl/
 
 - - - 
+- - -
 
 Developer’s black hole
 Như một quy luật tự nhiên, cứ 6 tháng OpenStack lại tung ra một phiên bản mới và giờ đây những projects trong phiên bản mới này cần lựa chọn ra được ai sẽ là một PTL (Project Team Lead) cho project đó. Mọi người sẽ nhìn vào đề xuất của các ứng viên (hy vọng là có nhiều đề xuất) và vote cho những đề xuất nghe có vẻ hợp lý với họ. Tôi lại tin rằng quá trình bầu chọn tỏ ra khá hiệu quả, chính vì thế bài viết này không có ý nghĩa nhiều với voters, mà hy vọng rằng nó sẽ giúp ích cho các ứng viên PTL.
