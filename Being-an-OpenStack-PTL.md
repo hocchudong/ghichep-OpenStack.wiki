@@ -1,6 +1,7 @@
 Bản dịch bài: "Being an OpenStack PTL"
+
 Link gốc: http://www.siliconloons.com/posts/2015-09-10-being-an-openstack-ptl/
-=======
+- - - 
 Người bạn tốt của tôi-Flavio Percoco gần đây đã xuất bản một bài viết tuyệt vời trên blog về ý nghĩa của việc trở thành một OpenStack PTL theo quan điểm của anh ấy. Làm OpenStack trong vòng 3 nhiệm kỳ, tôi tìm thấy bài viết của anh ấy rất đúng lúc và nó thật sự phản ánh những gì mà tôi tin rằng bất kỳ ai muốn ngồi lên vị trí OpenStack PTL nên tự tin có được trước khi quyết định cạnh tranh cho vị trí đó.
 
 Bài viết như vậy thì thật khó cho tôi khi trích dẫn một đoạn trong đó, nhưng tôi sẽ cố trích ra một đoạn ở đây: 
