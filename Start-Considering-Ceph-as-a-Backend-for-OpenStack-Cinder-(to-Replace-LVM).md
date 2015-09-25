@@ -1,3 +1,7 @@
+Bản dịch bài: "Start Considering Ceph as a Backend for OpenStack Cinder (to Replace LVM)"
+
+Link gốc ( Source) : http://www.sebastien-han.fr/blog/2014/06/02/start-considering-ceph-as-a-backend-for-openstack-cinder-replace-lvm/
+- - - 
 # Start-Considering-Ceph-as-a-Backend-for-OpenStack-Cinder-to-Replace-LVM
 
 Trở lại buổi summit Juno. Tôi đã tham dự hầu hết các phiên họp, thảo luận về lưu trữ và đã vô cùng sốc về việc các nhà cung cấp lưu trữ tránh không dùng Ceph. Tuy nhiên LVM, các backend lưu trữ cho Cinder đã luôn được nhắc đến. Có lẽ, nó là một dấu hiệu cho thấy Ceph được tham gia hơn? Nói về LVM, các cuộc khảo sát OpenStack ngoái cho thấy nó là backend được sử dụng nhiều hơn.
@@ -46,6 +50,4 @@ Nếu bạn là một nhà phát triển và điều duy nhất bạn tìm kiế
 
 Đừng có nghĩ là tôi sai, mục đích không phải là từ chối LVM hay bất cứ thứ gì tương tự. Mà chỉ là tôi tin rằng Ceph là con đường để đi khi nói về lưu trữ trong OpenStack. Một nghiên cứu cho thấy Ceph đứng ở vị trí thứ 2 chỉ sau LVM ( Ceph là 58 và LVM là 63). Những gì tôi muốn chứng tỏ trong bài viết này là chúng ta có thể tiến xa hơn. 
 
-##Nguồn bài viết 
 
-Source: http://www.sebastien-han.fr/blog/2014/06/02/start-considering-ceph-as-a-backend-for-openstack-cinder-replace-lvm/
