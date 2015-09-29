@@ -1,1 +1,1 @@
-ok 
+[https://github.com/hocchudong/tong-hop-ops/wiki/Being-an-OpenStack-PTL](https://github.com/hocchudong/tong-hop-ops/wiki/Being-an-OpenStack-PTL)
