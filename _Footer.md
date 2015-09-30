@@ -5,3 +5,4 @@
 5. [Something about being a PTL](https://github.com/hocchudong/tong-hop-ops/wiki/Something-about-being-a-PTL)
 6. [Start Considering Ceph as a Backend for OpenStack Cinder (to Replace LVM)](https://github.com/hocchudong/tong-hop-ops/wiki/Start-Considering-Ceph-as-a-Backend-for-OpenStack-Cinder-(to-Replace-LVM))
 7. [Zabbix Distribute Monitoring](https://github.com/hocchudong/tong-hop-ops/wiki/Zabbix-Distribute-Monitoring)
+8. [The OpenStack Big Tent](https://github.com/hocchudong/tong-hop-ops/wiki/The-OpenStack-Big-Tent)
