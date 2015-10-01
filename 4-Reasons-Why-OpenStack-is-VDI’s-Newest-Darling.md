@@ -1,0 +1,34 @@
+Bản dịch bài: "4 Reasons Why OpenStack is VDI’s Newest Darling"
+
+Link gốc: https://www.mirantis.com/openstack-portal/external-news/4-reasons-openstack-vdis-newest-darling/
+- - - 
+##4 lý dó vì sao OpenStack là VDI Newest Darling
+<ul>Karen Gondoly, COO, Leastream vào 24 tháng 9, 2015</ul>
+
+<ul>Bởi Karen Gondoly, COO của LeaStream</ul>
+<ul>" Chúng ta cần hỗ trợ nguồn nhân lực trên điện thoại. "</ul>
+<ul>" Người dùng thuyết phục chúng ta ủng hộ sáng kiến tự mang destop riêng ( BYOD)"</ul>
+<ul>" Chúng ta cần tập trung dữ liệu! "</ul>
+<ul> Gần như tất cả những người làm ngành IT đều đối mặt với một hoăc nhiều hơn những thử thách này.</ul>
+<ul> Cho đến bây giờ, giải pháp viên đạn bạc là để xây dựng một hạ tầng máy tính bàn ảo ( VDI ) để có thể đặt máy tính tại khu vực trung tâm dữ liệu thay vì tại bàn của người dùng. Sự sắp xếp này cho phép người dùng truy cập vào “máy tính để bàn” từ mọi nơi, sử dụng 1 thiết bị tiêu hao ít năng lượng hơn 1 thiết bị thực sự. Gần đây hơn, một số tổ chức có ý tưởng tiến bộ đã cân nhắc di chuyển các khối lượng công  việc vào điện toán đám mây.</ul>
+<ul>Vấn đề là gì? Thị trường máy tính ảo đã từ lâu là 1 thị trường lưỡng quyền, với 2 cái tên lớn – Vmware và Citrix – nắm quyền rộng rãi. Trong nhiều năm, những gã khổng lồ về công nghệ khác như Microsoft, Oracle và Red Hat đã cố gắng đặt chân vào khu vực này, nhưng chỉ thành công một phần nhỏ. Tình huống hiện tại không cho phép những công trình thí nghiệm và sự đổi mới – ít nhất là không cho phép nếu chúng ta không muốn đối đầu với sự chú ý từ nhà cung cấp thống trị. Vì thế, nếu bạn đang tìm cách triển khai VDI và máy tính để bàn như 1 dịch vụ (Daas), bạn có thể  bị rơi vào giữa thị trường lưỡng quyền và kẹt giữa một nơi khá khó khăn.</ul>
+<ul>May mắn sao, một công nghệ mới đã xuất hiện, sẵn sàng gây dấu ấn trên thị trường VDI. Giải pháp được đưa ra gói gọn dưới dạng 1 wrapper nguồn mở có tên OpenStack, và đối với các kĩ sư hệ thống nó có thể được coi là người yêu mới nhất của VDI.  OpenStack đang được tăng cường sử dụng để điều khiển lượng lớn tính toán, lưu trữ, và làm việc với tài nguyên mạng. Tại sao không sử dụng nó cùng với môi trường máy tính để bàn ảo? OpenStack có thể làm được bởi tự hao tốn từ VDI và nó cũng là 1 lựa chọn khả thi dành cho các tổ chức đang tìm kiếm sự thay thế trong việc điều hành máy tính để bàn trên những phần cứng chuyên dụng tại trung tâm dữ liệu. </ul>
+##Thu hút sự chú ý đến OpenStack VDI và Daas
+<ul>Như 1 phần nhiệm vụ của nó, OpenStack đem đến cho nhà phát triển khả năng xây dựng trình đám mây công cộng và riêng tư với kích thước khổng lồ có khả năng mở rộng. Tính linh hoạt và khả năng mở rộng của một nền tảng có nguồn mở như OpenStack tạo ra chỗ đứng vững chãi cho công việc ảo hóa máy tính để bàn.</ul>
+<ul>
+Ngoài ra, OpenStack truyền tải một số bí quyết “phải-có” để triển khai máy tính để bàn có máy chủ là điện toán đám mây. Sẵn có khi yêu cầu? Có. Nhiều người thuê mượn 1 lúc? Có. Làm việc trên mạng? Có. Kiểm soát hao tổn? Có. Trong 1 bản thiết kế gần đây về việc xây dựng máy tính để bàn có máy chủ là điện toán đám mây, tôi đã bàn luận về tất cả các chi tiết. Còn bây giờ, hãy tìm hiểu kĩ hơn về điều gì khiến OpenStack trở thành 1 lựa chọn khả thi dành cho cả các tổ chức và cho cả các nhà cung cấp dịch vụ, những người đang tìm cách triển khai dự án máy tính để bàn có tổ chức.</ul>
+###1. Tính sẵn có theo nhu cầu ( On-Demand Availability):
+<ul>Là 1 phương diện mang tính then chốt trong việc “biến một trung tâm thông tin thành 1 trình điện toán đám mây” là sự thật giúp cho người sử dụng chủ yếu có thể yêu cầu và nhanh chóng nhận được quyền truy cập tới nguồn có tổ chức. Sử dụng OpenStack, bạn có thể có được tính sẵn có khi yêu cầu từ máy tính để bàn.</ul>
+<ul>Cách nó hoạt động: Đơn giản, nó đưa thẳng lên một máy ảo cơ sở ngay lập tức bằng cách sử dụng hệ thống điều hành mà bạn chọn, cài đặt ứng dụng mà người sử dụng chủ yếu cần, và rồi tạo ra 1 image từ trường hợp đó. Khi on-boarding nhân viên mới, bạn có thể triển khai một máy tính để bàn đã được đặt cấu hình trước đó bằng 1 trong những image của bạn. Bằng cách tạo ra 1 image cho mỗi máy ảo (hoặc cho mỗi khách hàng, nếu bạn là nhà cung cấp dịch vụ), bạn có thể cho phép người dùng mới truy cập và sử dụng chỉ trong vài phút.</ul>
+###2. Tính đa thuê mượn (multi-tenancy) 
+<ul>Không cần nói cũng có thể hiểu được rằng nếu bạn đang quản lí máy tính để bàn cho một tổ chức độc lập, bạn cần giữ cho những máy tính đó được cô lập. Nếu bạn là  1 quản lí IT muốn điều hành 1 trình điện toán đám mây riêng tư cho tổ chức của chính bạn, có lẽ đa thuê mượn cũng không quan trọng cho lắm., nhưng bạn có thể nghĩ đến những bộ phận làm việc khác trong tổ chức của bạn như những cá nhân thuê mượn khác</ul>
+<ul>Chìa khóa cho tính đa thuê mượn là có thể cô lập sự quản lí và theo dõi tài nguyên, và  OpenStack có thể giúp bạn điều đó</ul>
+<ul>Cách nó hoạt động: Để hỗ trợ cho việc quản lí tính đa thuê mượn trong OpenStack, bạn có thể đề cao khái niệm của những dự án. Nếu bạn tách riêng những trường hợp và hình ảnh bằng dự án của bạn, bạn có thể dễ dàng theo dõi sự tiêu thụ tài nguyên từ mỗi khách hàng. Dự án còn cho phép đặt ra các  giới để đảm bảo rằng các khách hàng cụ thể không sử dụng quá tài nguyên được phân bố, hoặc gây ảnh hưởng tiêu cực đến khách hàng khác.</ul>
+###3. Làm việc trên mạng (Networking):
+<ul>Về mặt ý tưởng, bạn muốn máy tính để bàn hoạt động như thể chúng thực sự được đặt ở nhiều trung tâm dữ liệu để dữ liệu của khách hàng được cô lập. Cám ơn rằng, các công cụ làm việc trên mạng có thể giúp bạn làm điều đó.</ul>
+<ul>Cách nó hoạt động: Trong OpenStack, bạn có thể định rõ mạng riêng tư của mỗi người thuê, bao gồm phạm vi địa chỉ IP, mạng con, và bộ định tuyến  (tất cả những thứ bạn có thể có trong 1 mạng vật lí), và sau đó bạn cung cấp cho máy tính của người dùng trở thành 1 virtual private cloud (VPC) phù hợp.</ul>
+###4. Ít tốn kém
+<ul>Cuối cùng, hãy nói về tiền bạc. VDI cổ điển đã bị ngừng lại vì sự tốn kém và sự phức tạp liên quan đến xây dựng giải pháp đó. Hoàn thiện OpenStack có thể ko giải quyết được vấn đề phức tạp, nhưng nó chắc chắn giải quyết được 1 số về tiền bạc.</ul>
+<ul>Cách hoạt động: Vì nó là mã nguồn mở, bạn tránh những lệ phí giấy phép quảng cáo liên quan đến những VDI stack hoặc những giải pháp Daas khác. Ngoài ra, vì phần mềm quản lí điện toán đám mây giúp chúng ta tối đa hóa mức sử dụng trung tâm dữ liệu, bạn có thể có khả năng giảm mức độ sử dụng phần cứng.</ul>
+###Một tầm nhìn xa
+<ul>Một tương lai sáng lạng cho OpenStack VDI và DaaS. Người dùng có khả năng giảm phí hao tổn từ ciệc triển khai máy tính Windows trong mức đo đếm, tăng sự linh hoạt, và nâng cao quyền truy cập để tính toán tài nguyên qua các thiết bị. Trong khi OpenStack tiếp tục trưởng thành và hệ sinh thái quanh nó cũng lớn lên, đang có rất nhiều chỗ trống cho sự đổi mới.</ul>
