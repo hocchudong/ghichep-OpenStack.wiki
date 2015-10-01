@@ -6,3 +6,4 @@
 6. [Start Considering Ceph as a Backend for OpenStack Cinder (to Replace LVM)](https://github.com/hocchudong/tong-hop-ops/wiki/Start-Considering-Ceph-as-a-Backend-for-OpenStack-Cinder-(to-Replace-LVM))
 7. [Zabbix Distribute Monitoring](https://github.com/hocchudong/tong-hop-ops/wiki/Zabbix-Distribute-Monitoring)
 8. [The OpenStack Big Tent](https://github.com/hocchudong/tong-hop-ops/wiki/The-OpenStack-Big-Tent)
+9. [4 Reasons Why OpenStack is VDI’s Newest Darling](https://github.com/hocchudong/tong-hop-ops/wiki/4-Reasons-Why-OpenStack-is-VDI%E2%80%99s-Newest-Darling)
