@@ -1,6 +1,6 @@
 Bản dịch bài: "OpenStack CPU topology for High Throughput Computing"
 
-Link gốc ( Source) : http://www.sebastien-han.fr/blog/2014/06/02/start-considering-ceph-as-a-backend-for-openstack-cinder-replace-lvm/
+Link gốc ( Source) :http://greenstack.die.upm.es/2015/08/01/openstack-cpu-topology-for-high-throughput-computing/
 - - - 
 # OpenStack CPU topology for High Throughput Computing
 
