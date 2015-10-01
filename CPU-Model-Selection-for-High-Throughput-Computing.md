@@ -21,3 +21,44 @@ Có một số yếu tố để xem xét cho lựa chọn này
 - Hiệu suất sẽ thay đổi theo host passthrough, các ứng dụng có thể sử dụng đầy đủ tính năng thiết lập của bộ xử lý.  
 
 Tác động chính xác về hiệu năng sẽ khác nhau tùy theo ứng dụng. High Energy Physics sử dụng benchmark HEPSec06.  Chúng tôi quan sát xung quanh việc giảm 4% hiệu suất của CPU với ứng dụng sử dụng ràng buộc sử dụng mô hình máy chủ. Di chuyển về mặc định mới một chi phí là 5%
+
+<img src=http://i.imgur.com/188HnOh.png width="80%" height="80%" border="1">
+
+Với những khác biệt đáng kể, các đám mây CERN được cấu hình như vậy mà
+
+- hypervisor chạy tính toán khối lượng công việc chuyên sâu được cấu hình cho hiệu suất tối đa (passthrough). Những khối lượng công việc nói chung là dễ dàng để tái tạo như vậy không có nhu cầu cho việc di chuyển giữa các hypervisor (chẳng hạn như bảo hành thay thế) nhưng thay vì các trường hợp mới có thể được tạo ra trên các phần cứng mới và các trường cũ đã bị xóa
+- hypervisors chạy dịch vụ được cấu hình với host model để họ có thể được di chuyển giữa các thế hệ thiết bị và giữa các hypervisor nếu cần thiết như một sự can thiệp
+
+Trong tương lai, chúng ta sẽ quan tâm đến việc thiết lập này là một lựa chọn cho việc tạo máy ảo như dữ liệu meta vào lệnh boot nova hoặc một tài sản cụ thể về một hình ảnh để người dùng cuối có thể chọn tùy chọn thích hợp cho khối lượng công việc của họ.
+
+##host-passthrough
+```sh
+# cat /proc/cpuinfo
+processor       : 0
+vendor_id       : GenuineIntel
+cpu family      : 6
+model           : 62
+model name      : Intel(R) Xeon(R) CPU E5-2650 v2 @ 2.60GHz
+stepping        : 4
+microcode       : 1
+cpu MHz         : 2593.748
+cache size      : 4096 KB
+physical id     : 0
+siblings        : 1
+core id         : 0
+cpu cores       : 1
+apicid          : 0
+initial apicid  : 0
+fpu             : yes
+fpu_exception   : yes
+cpuid level     : 13
+wp              : yes
+flags           : fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss syscall nx pdpe1gb rdtscp lm constant_tsc arch_perfmon rep_good unfair_spinlock pni pclmulqdq ssse3 cx16 pcid sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm xsaveopt fsgsbase smep erms
+bogomips        : 5187.49
+clflush size    : 64
+cache_alignment : 64
+address sizes   : 46 bits physical, 48 bits virtual
+power management:
+
+```
+
