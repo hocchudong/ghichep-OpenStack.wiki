@@ -12,3 +12,4 @@
 12. [Huge Page support in OpenStack Compute](https://github.com/hocchudong/tong-hop-ops/wiki/Huge-Page-support-in-OpenStack-Compute)
 13. [NUMA and CPU Pinning in High Throughput Computing](https://github.com/hocchudong/tong-hop-ops/wiki/NUMA-and-CPU-Pinning-in-High-Throughput-Computing)
 14. [OpenStack CPU topology for High Throughput Computing](https://github.com/hocchudong/tong-hop-ops/wiki/OpenStack-CPU-topology-for-High-Throughput-Computing)
+15. [Start Considering Ceph as a Backend for OpenStack Cinder (to Replace LVM)](https://github.com/hocchudong/tong-hop-ops/wiki/Start-Considering-Ceph-as-a-Backend-for-OpenStack-Cinder-(to-Replace-LVM))
