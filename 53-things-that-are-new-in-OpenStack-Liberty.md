@@ -6,7 +6,7 @@ Link gốc: https://www.mirantis.com/blog/53-things-new-openstack-liberty/
 Phiên bản thứ 12 của OpenStack, Liberty, sẽ ra mắt ngày 15/10, chúng ta có thể chờ đợi điều gì sau 6 tháng phát triển?
 
 ##Nova: NFV và triển khai phạm vi lớn
-1. NFV: 
+1. NFV: NFV nói riêng hay Neuton nói chung sẽ làm việc nhiều hơn với Nova.
 2. Cells management: Cells cho phép triển khai các đám mây OpenStack lớn bằng cách nhóm các tài nguyên dùng chung lại để quản lý dễ dàng hơn. Quản trị viên có thể chia tách các tài nguyên đang sử dụng vào các cells và hệ thống biết sẽ phải tìm chúng ở đâu.
 
 ##Neutron: Quản lý tốt hơn thông qua tính năng 'Security' và 'Bandwidth', dễ dàng chuyển sang IPv6
@@ -90,5 +90,5 @@ Phiên bản thứ 12 của OpenStack, Liberty, sẽ ra mắt ngày 15/10, chún
 52. Tiện lợi: Quản trị project có thể tạo CA cho từng project, và sau đó người dùng có thể tạo các chứng thực tự kí x.509 từ các CA của project của họ.
 
 ##Congress: 
-53. Độ linh hoạt
+53. Độ linh hoạt: cung cấp nhiều hơn các hàm gọi API cho người dùng can thiệp
 
