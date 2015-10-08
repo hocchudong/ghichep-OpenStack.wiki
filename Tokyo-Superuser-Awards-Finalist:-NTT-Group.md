@@ -51,17 +51,24 @@ Khá nhiều bug đã được loại bỏ và nhiều cải thiện đã đư�
 
 65 nhà phát triển của NTT group đã đóng góp phát triển nên những ứng dụng dưới đây trong OpenStack:
 <ul>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
+<li>	Live migration trong KVM, hỗ trợ IPv6 trong dự án Nova</li>
+<li>	Hỗ trợ đa Card mạng (NICs)</li>
+<li>	Hỗ trợ vendor plugin(Metaplugin)</li>
+<li> Cấu hình định tuyến tĩnh router</li>
+<li> Nhiều node hỗ trợ của l3-agent và dhcp-agent</li>
+<li> Schedule hỗ trợ block tại agent bắt đầu từ dự án Neutron</li>
+<li> Chuyển đổi image giữa Cinder volume và Glance</li>
+<li> Kiểm soát dowload image với nhiều thuộc tính kiểm tra</li>
+<li> Thể hiện luồng làm việc</li>
+<li> Driver Sheepdog trên Cinder và Glance </li>
+<li> Toàn cầu hóa sự cải tiến mở rộng cluster</li>
+<li> Amazon S3 tương hợp với API hỗ trợ</li>
+<li> Gian diện plugin cho các code tẩy xóa</li>
 <li></li>
 <li></li>
 <li></li>
 <li></li>
 </ul>
-
 
 
 
