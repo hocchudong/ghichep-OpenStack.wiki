@@ -63,12 +63,37 @@ Khá nhiều bug đã được loại bỏ và nhiều cải thiện đã đư�
 <li> Driver Sheepdog trên Cinder và Glance </li>
 <li> Toàn cầu hóa sự cải tiến mở rộng cluster</li>
 <li> Amazon S3 tương hợp với API hỗ trợ</li>
-<li> Gian diện plugin cho các code tẩy xóa</li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
+<li> Giao diện plugin cho các code tẩy xóa</li>
+<li> Cải thiện project Swift</li>
+<li> Network gateway như là nguồn tài nguyên trên project Heat</li>
+<li> Thực thi chính sách cho tất cả các nguồn dữ liệu</li>
+<li> Non-JSON format nguồn dữ liệu hỗ trợ trên project Congress</li>
+<li> Cải tiến API reference trên project Documentation</li>
 </ul>
+Chúng tôi đã phát triển các thành phần máy ảo với khả năng đáp ứng cao (VMHA) cho việc triển khai OpenStack KVM của Nova và giúp nó trở thành mã nguồn mở với cộng đồng. Dự án có tên gọi Masakari được phát hành dưới bản quên của Apache trên github. Nó cũng được giới thiệu với các nhà điều hành tại buổi gặp mặt ở Palo Alto.
 
+Kota Tsuyuzaki là 1 thành viên chủ chốt của dự án Swift. Anh ấy đã tham gia cả bốn cuộc gặp mặt giai đoạn giữa của dự án Swift năm ngoái, và hiện nay anh ấy đang là đầu tàu của cộng đồng phát triển Swift cùng với 1 số thành viên cốt cán khác. Mitsuhiro Shigematsu là 1 thành viên của dự án chéo Liaisons. Anh ấy hiện đang chịu trách nhiệm với những tài liệu Ironic và dự án kết hợp liaisons giữa Neutron và Ironic.
 
+Chúng tôi đã tham gia tất cả những hội nghị của OpenStack. Akihiki Murakami đã tham gia hội nghị đầu tiên ở Austin vào tháng 7 năm 2010. Koji lida tham gia hội nghị thứ hai cho Bexar tại San Antonio tháng 10 năm 2010. Chúng tôi cũng đã tham gia tất cả những buổi gặp mặt các nhà điều hành giữa vòng tuần hoàn của OpenStack trừ cuộc họp mặt đầu tiên. Shintaro Mizuno đã tham gia cuộc gặp mặt thứ 2 tại San Antonio tháng 8 năm 2014.
 
+Góp mặt trong các buổi hội nghị cũng như buổi gặp mặt, chúng tôi đã chia sẻ những kinh nghiệm, hiểu biết cũng như có những buổi nói chuyện sau:
+<ul>
+<li>•	Shintaro Mizuno, “User Panel: Làm cách nào để đưa OpenStack gần hơn với các công ty” tại hội nghị ở Hồng Công</li>
+<li>•	Masahito Muroi, “3 cấu hình không thể chấp nhận được” hội nghị ở Hồng Công</li>
+<li>•	Masahito Muroi, “hình mẫu việc triển khai hội tụ stack nóng trở lại – A RE RE một lần nữa”, tại hội nghị Alanta</li>
+<li>•	Sampath Priyankara, “kết nối đa địa chỉ với khách hang và kết hợp với OpenStack và NSX”, Hội nghị Atlanta</li>
+<li>•	Takuma Watanabe, “máy ảo  với khả năng đáp ứng cao mà không cần tinh chỉnh cấu hình”, tại hội nghị Atlanta</li>
+<li>•	Kota Tsuyuzaki, “Sao chép đối tượng 1 cách hiệu quả hơn”, tại hội nghị Alanta</li>
+<li>•	Takashi Natsume, “Nâng cấp OpenStack mà không cần ngưng vận hành”, hội nghị Paris</li>
+<li>•	Hirofumi Ichihara, “Neutron CL hoạt động trên Docker” hội nghị Paris.</li>
+<li>•	Masahito Muroi, “Cách tạo ra 1 cloud ngang tầm với cloud của nhà mạng”, Hội nghị paris</li>
+<li>•	Kentaro Tanaka, “Máy ảo với khả năng đáp ứng cao sử dụng hàm API evacuate”, hội nghị Paris.</li>
+<li>•	Sampath Priyankara,, “Bảo vệ hình ảnh công chúng của glance trong những cloud mang tầm cỡ nhà mạng”, hội nghi Paris</li>
+<li>•	Daisuke Morita, “thiết kế trong tương lai của giao diện Auth cho Tempest”, hội nghị Paris</li>
+<li>•	Kota Tsuyuzaki, “Có gì mới Swift ?, Cộng đồng được phân bố trên toàn cầu đằng sau Swift ”, tại hội nghị Vancouver</li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
+<li></li>
