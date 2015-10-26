@@ -54,7 +54,7 @@ Chúng tôi nhìn thấy trong Ansible một liên kết hoàn hảo với các 
 
   Mô đun như thế nào? Hãy để tôi đưa ra một ví dụ.
   
-  Tính năng mô đun của Ansible trải rộng từ quản lý lưu trữ images trên OpenStack Image Service(Glance) để quản lý container Linux để thu thập dữ liệu từ kiểm soát phân phối ứng dụng F5 Big-IP.
+  Tính năng mô đun của Ansible trải rộng từ quản lý lưu trữ images trên OpenStack Image Service(Glance) để quản lý  Linux containers để thu thập dữ liệu từ kiểm soát phân phối ứng dụng F5 Big-IP.
 
 - **Ansible là một dự án mã nguồn mở rất phổ biến.**
  
@@ -70,7 +70,7 @@ Chúng tôi nhìn thấy trong Ansible một liên kết hoàn hảo với các 
 
 -	**Ansible cung cấp triển khai nhiều tầng.**
 
-  Ansible được thiết kế để hỗ trợ việc triển khai và cấu hình của một ứng dụng đa tầng, thông qua VMs và container. Điều này có nghĩa là các tổ chức có thể tự động cung cấp các thành phần khác nhau của cùng một ứng dụng trên lớp hiệu quả nhất để chạy chúng: quy mô khối lượng công việc trên kim loại trần và công cụ máy chủ ảo, khối lượng công việc trên điện toán đám mây IaaS và PaaS. Chúng tôi không tin tưởng phương pháp tiếp cận một kích thước phù hợp với tất cả” và chúng tôi cam kết hỗ trợ phạm vi rộng nhất của cơ sở hạ tầng và nền tảng có thể.
+  Ansible được thiết kế để hỗ trợ việc triển khai và cấu hình của một ứng dụng đa tầng, thông qua VMs và containers. Điều này có nghĩa là các tổ chức có thể tự động cung cấp các thành phần khác nhau của cùng một ứng dụng trên lớp hiệu quả nhất để chạy chúng: quy mô khối lượng công việc trên kim loại trần và công cụ máy chủ ảo, khối lượng công việc trên điện toán đám mây IaaS và PaaS. Chúng tôi không tin tưởng phương pháp tiếp "cận một kích thước phù hợp với tất cả” và chúng tôi cam kết hỗ trợ phạm vi rộng nhất của cơ sở hạ tầng và nền tảng có thể.
 
   Sự hỗ trợ nhiều bậc của Ansible đi đến đâu? Dưới đây là một ví dụ.
   
