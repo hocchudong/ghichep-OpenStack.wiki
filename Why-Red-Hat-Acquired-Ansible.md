@@ -105,7 +105,7 @@ Nếu bạn đã đọc đến đây, bạn đã có một ý tưởng khá tố
 
 Khách hàng Red Hat sẽ có thể áp dụng làm theo bất kỳ trong ba như một sản phẩm độc lập, nhưng chúng tôi sẽ khó làm việc để thắt chặt sự tích hợp giữa ba để giúp họ làm việc tuyệt vời với nhau.
 
-Chúng tôi tất vui mừng có một đội ngủ Ansible gia nhập vào gia đình Red Hat và chúng tôi không thể chờ đợi để đưa sản phẩm tới tay khách hàng của chúng tôi.
+Chúng tôi rất vui mừng có một đội ngũ Ansible gia nhập vào gia đình Red Hat và chúng tôi không thể chờ đợi để đưa sản phẩm tới tay khách hàng của chúng tôi.
 
 
 
