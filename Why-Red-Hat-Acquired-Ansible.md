@@ -28,7 +28,7 @@ Tự động hóa giúp các tổ chức IT giải quyết nhu cầu ngày càng
   
 -	**Sự điều phối dịch vụ trong qua quá trình tự động hóa IT.**
 
-  Tham vọng cuối cùng của các tổ chức IT trên toàn thế giới là cung cấp cho một LOB dự phòng hoàn toàn tự động của toàn bộ     ngăn xếp ưng dụng của họ, thông qua máy ảo(VMs) hoặc bình chứa, hoặc “điều phối dịch vụ”. Đây là một tham vọng xưa cũ như    các đám mây cá nhân, và chưa có một ngành công nghiệp nào đấu tranh để làm nó trở thành hiện thực. Vấn đề là điều phối và    tự động hóa là hai quá trình rất nhiều thách thức, và thiếu các giao diện chuẩn để kết hợp chúng theo quy trình.
+  Tham vọng cuối cùng của các tổ chức IT trên toàn thế giới là cung cấp cho một LOB dự phòng hoàn toàn tự động của toàn bộ     ngăn xếp ứng dụng của họ, thông qua máy ảo(VMs) hoặc container, hoặc “điều phối dịch vụ”. Đây là một tham vọng xưa cũ như    các đám mây cá nhân, và chưa có một ngành công nghiệp nào đấu tranh để làm nó trở thành hiện thực. Vấn đề là điều phối và    tự động hóa là hai quá trình rất nhiều thách thức, và thiếu các giao diện chuẩn để kết hợp chúng theo quy trình.
 
   Red Hat CloudForms, nền tảng quản lý điện toán của chúng tôi đứng đầu trong hạng điều phối toàn bộ vòng đời của một ứng      dụng doanh nghiệp ( từ tính dự phòng cho đến kết thúc), theo như các chính sách cấu hình và tuân thủ.
 
@@ -44,17 +44,17 @@ Chúng tôi nhìn thấy trong Ansible một liên kết hoàn hảo với các 
 
   Tìm kiếm Google nhanh sẽ tiết lộ một quan điểm nhất quán áp đảo về đường cong học tập thấp của Ansible và quản lý khá đơn    giản của nó. Như khi chúng tôi cung cấp một IT không má sát, khách hàng của chúng tôi cần để giải quyết các thế hệ hiện tại   và tương lai, tập trung vào “sự đơn giản” là rất quan trọng. Sự đơn giản như thế nào? Hãy để tôi đưa ra hai ví dụ.
 
-  Ví dụ thứ nhất: “playbooks” của Ansible được viết bẳng chữ số YAML con người có thể đọc được, nó dễ dàng hơn để viết và duy   trì quy trình tự động hóa.
+  Ví dụ thứ nhất: “playbooks” của Ansible được viết bằng chữ số YAML con người có thể đọc được, nó dễ dàng hơn để viết và duy   trì quy trình tự động hóa.
   
   Ví dụ thứ hai: Ansible là một đại lý, sử dụng tiêu chuẩn kết nối SSH để thực hiện quy trình tự động hóa, làm nó dễ dàng hơn   để hoàn nhập vào môi trường doanh nghiệp IT hiện có và cơ chế hoạt động phức tạp của nó.
 
 - **Ansible là mô đun.**
 
-  Tại thời điểm viết bài, Ansible gồm trên 400 mô đun, có thể được gọi theo ý muốn để mở rộng tính năng của sản phẩm vượt ra   những tính năng cốt lõi và ý định của nó. Đây là một tính năng quan trọng của sản phầm mà chúng tôi muốn đưa ra trong tất    cả các sản phẩm quản lý Red Hat để hỗ trợ khác hàng của chúng tôi nhu cầu phát triển của họ về sự trưởng thàng, phức tạp và   quy mô IT của họ.
+  Tại thời điểm viết bài, Ansible gồm trên 400 mô đun, có thể được gọi theo ý muốn để mở rộng tính năng của sản phẩm vượt ra   những tính năng cốt lõi và ý định của nó. Đây là một tính năng quan trọng của sản phầm mà chúng tôi muốn đưa ra trong tất    cả các sản phẩm quản lý Red Hat để hỗ trợ khác hàng của chúng tôi nhu cầu phát triển của họ về sự trưởng thành, phức tạp và   quy mô IT của họ.
 
   Mô đun như thế nào? Hãy để tôi đưa ra một ví dụ.
   
-  Tính năng mô đun của Ansible trải rộng từ quản lý lưu trữ hình ảnh in dịch vụ hình ảnh OpenStack(Glance) để quản lý bình     chứa Linux để thu thập dữ liệu từ kiểm soát phân phối ứng dụng F5 Big-IP.
+  Tính năng mô đun của Ansible trải rộng từ quản lý lưu trữ images trên OpenStack Image Service(Glance) để quản lý container Linux để thu thập dữ liệu từ kiểm soát phân phối ứng dụng F5 Big-IP.
 
 - **Ansible là một dự án mã nguồn mở rất phổ biến.**
  
@@ -70,7 +70,7 @@ Chúng tôi nhìn thấy trong Ansible một liên kết hoàn hảo với các 
 
 -	**Ansible cung cấp triển khai nhiều tầng.**
 
-  Ansible được thiết kế để hỗ trợ việc triển khai và cấu hình của một ứng dụng đa tầng, thông qua VMs và bình chứa. Điều này   có nghĩa là các tổ chức có thể tự động cung cấp các thành phần khác nhau của cùng một ứng dụng trên lớp hiệu quả nhất để     chạy chúng: quy mô khối lượng công việc trên kim loại trần và công cụ máy chủ ảo, khối lương công việc trên điện toán đám    mây IaaS và PaaS. Chúng tôi không tin tưởng phương pháp tiếp cận một kích thước phù hợp với tất cả” và chúng tôi ccan kết    hỗ trợ phạm vi rộng nhất của cơ sở hạ tầng và nền tảng có thể.
+  Ansible được thiết kế để hỗ trợ việc triển khai và cấu hình của một ứng dụng đa tầng, thông qua VMs và container. Điều này có nghĩa là các tổ chức có thể tự động cung cấp các thành phần khác nhau của cùng một ứng dụng trên lớp hiệu quả nhất để chạy chúng: quy mô khối lượng công việc trên kim loại trần và công cụ máy chủ ảo, khối lượng công việc trên điện toán đám mây IaaS và PaaS. Chúng tôi không tin tưởng phương pháp tiếp cận một kích thước phù hợp với tất cả” và chúng tôi cam kết hỗ trợ phạm vi rộng nhất của cơ sở hạ tầng và nền tảng có thể.
 
   Sự hỗ trợ nhiều bậc của Ansible đi đến đâu? Dưới đây là một ví dụ.
   
@@ -82,7 +82,7 @@ Chúng tôi nhìn thấy trong Ansible một liên kết hoàn hảo với các 
 
   Sự hỗ trợ nhiều lớp của Ansible đi đến đâu? Dưới đây là một ví dụ.
   
-  Ansible có thể tự động hóa mọi thứ bao gồm cả cấu hình mạng, lưu trữ, tính toán (ví dụ máy ảo OpenStack), OS, hệ trung gian   (ví dụ miền trung gian Red Hat JBoss) và cuối cùng là tầng ứng dụng.
+  Ansible có thể tự động hóa mọi thứ bao gồm cả cấu hình network, storage, compute (ví dụ máy ảo OpenStack), OS, hệ trung gian   (ví dụ Red Hat JBoss Middleware) và cuối cùng là tầng ứng dụng.
   
 - **Ansible hỗ trợ trường IT không đồng nhất.**
 
@@ -101,7 +101,7 @@ Nếu bạn đã đọc đến đây, bạn đã có một ý tưởng khá tố
 
 - **Ansible** sẽ tự động trích lập và cấu hình các nguồn cở sở hạ tầng và các ứng dụng trong mỗi tầng kiến trúc, như yêu cầu thông qua các cổng thông tin dự liệu tự phục vụ CloudForms. Điều này sẽ bao gồm việc triển khai các đại lý truyền hình vệ tinh Red Hat trên máy kim loại trần khi các trường hợp yêu cầu nó.
 
-- **Truyền hình vệ tinh Red Hat** sẽ tiếp tục cho phép trích lập và cấu hình hệ thống Red Hat (và các bản vá lỗi bảo mật và cập nhật phần mềm) trong mỗi tầng kiến trúc, như được định nghĩa bởi các quy trình tự động hóa Ansible. 
+- **Red Hat Satellite** sẽ tiếp tục cho phép trích lập và cấu hình hệ thống Red Hat (và các bản vá lỗi bảo mật và cập nhật phần mềm) trong mỗi tầng kiến trúc, như được định nghĩa bởi các quy trình tự động hóa Ansible. 
 
 Khách hàng Red Hat sẽ có thể áp dụng làm theo bất kỳ trong ba như một sản phẩm độc lập, nhưng chúng tôi sẽ khó làm việc để thắt chặt sự tích hợp giữa ba để giúp họ làm việc tuyệt vời với nhau.
 
