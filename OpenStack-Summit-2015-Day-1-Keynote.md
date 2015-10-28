@@ -1,3 +1,9 @@
+Bản dịch bài: "OpenStack Summit 2015 Day 1 Keynote"
+
+http://blog.scottlowe.org/2015/10/27/openstack-summit-day-1-keynote/
+
+- - -
+
 Đây là một liveblog của bài diễn thuyết ngày 1 ở Openstack Summit tại Tokyo Nhật Bản. Như là khá thường xuyên tại các hội nghị như thế này, mạng wifi đã đạt tới giới hạn của nó vì vậy tôi có thể không xuất bản liveblog này cho đến khi kết thúc bài phát biểu (hoặc thậm chí có thể sau đó trong ngày)
 
 Sau khi lời giới thiệu ngắn gọn bởi một trong những người leader của Nhóm người dùng Openstack tại Nhật Bản (Tôi không thể biết tên anh ấy) , Jonathan Bryce lên sân khấu. Jonathan mất 1 vài phút để chào đón những người tham dự, cảm ơn các nhà tài trợ cho hội nghị, và đi qua một số luận lý (các khách sạn khác nhau, các bữa ăn, sự giúp đỡ , vv).  Jonathan thông báo các chứng nhận cá nhân đầu tiên cho Openstack -  Certified Openstack Administrator. Bài kiểm tra cấp giấy chứng nhận sẽ có sẵn vào năm 2016. Không có nhiều chi tiết được đưa ra, tôi cho rằng mọi chi tiết sẽ được công bố trong những ngày tới hoặc những tuần tới.
