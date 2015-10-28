@@ -15,3 +15,4 @@
 15. [Start Considering Ceph as a Backend for OpenStack Cinder (to Replace LVM)](https://github.com/hocchudong/tong-hop-ops/wiki/Start-Considering-Ceph-as-a-Backend-for-OpenStack-Cinder-(to-Replace-LVM))
 16. [53 things that are new in OpenStack Liberty](https://github.com/hocchudong/tong-hop-ops/wiki/53-things-that-are-new-in-OpenStack-Liberty)
 17. [Tokyo Superuser Awards Finalist: NTT Group](https://github.com/hocchudong/tong-hop-ops/wiki/Tokyo-Superuser-Awards-Finalist:-NTT-Group)
+18. [OpenStack Liberty (and enterprise readiness) has arrived](https://github.com/hocchudong/tong-hop-ops/wiki/OpenStack-Liberty-%28and-enterprise-readiness%29-has-arrived)
