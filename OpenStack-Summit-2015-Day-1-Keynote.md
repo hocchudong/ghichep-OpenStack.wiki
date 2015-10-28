@@ -1,8 +1,11 @@
 Bản dịch bài: "OpenStack Summit 2015 Day 1 Keynote"
 
-http://blog.scottlowe.org/2015/10/27/openstack-summit-day-1-keynote/
+Link gốc: http://blog.scottlowe.org/2015/10/27/openstack-summit-day-1-keynote/
 
 - - -
+OpenStack Summit 2015 Day 1 Keynote
+
+Ngày 27 tháng 10, 2015
 
 Đây là một liveblog của bài diễn thuyết ngày 1 ở Openstack Summit tại Tokyo Nhật Bản. Như là khá thường xuyên tại các hội nghị như thế này, mạng wifi đã đạt tới giới hạn của nó vì vậy tôi có thể không xuất bản liveblog này cho đến khi kết thúc bài phát biểu (hoặc thậm chí có thể sau đó trong ngày)
 
