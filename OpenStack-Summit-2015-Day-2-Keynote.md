@@ -4,8 +4,10 @@ Link gốc: http://blog.scottlowe.org/2015/10/28/openstack-summit-day-2-keynote/
 - - -
 
 OpenStack Summit 2015 Day 2 Keynote
+
 28 tháng 10 năm 2015
-Mark Collier, COO của OpenStack Foundation, đã chiếm lĩnh lấy sân khấu. Ông bắt đầu với một câu chuyện về việc gặp gỡ những người mới, học hỏi những điều mới,chia sẻ những câu chuyện về OpenStack, và khuyến khích những người tham dự Hội nghị tham gia vào những hoạt động này khi họ đang ở đây
+
+Mark Collier, COO của OpenStack Foundation bắt đầu với một câu chuyện về việc gặp gỡ những người mới, học hỏi những điều mới,chia sẻ những câu chuyện về OpenStack, và khuyến khích những người tham dự Hội nghị tham gia vào những hoạt động này khi họ đang ở đây.
 
 Mark sau đó chuyển sang bàn luận về Liberty ( phiên bản gần đây nhất ), cũng như thảo luận lại về mô hình tổ chức mới của Jonathan Bryce ( mô hình Big Tent ). Ông đặc biệt đề cập đến các dự án mới trong mô hình Big Tent như Astara và Kuryr. Ông ấy nhìn vào những hoạt động phát triển dành cho tất cả các project khác nhau để xem những dự án nào là " tích cực nhất", và thấy được rằng Neutron là dự án tích cực nhất. Theo khảo sát người dùng năm ngoái, 68% dã chạy Neutron. Trong cuộc khảo sát người dùng gần đây nhất, con số đó đã tăng lên đến 89% - nghĩa rằng phần lớn những OpenStack cloud đang trong quá trình khởi tạo đang chạy Neutron.
 
