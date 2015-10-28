@@ -2,7 +2,7 @@ Bản dịch bài: "4 Reasons Why OpenStack is VDI’s Newest Darling"
 
 Link gốc: https://www.mirantis.com/openstack-portal/external-news/4-reasons-openstack-vdis-newest-darling/
 - - - 
-##4 lý dó vì sao OpenStack là VDI Newest Darling
+##4 lý do vì sao OpenStack là VDI Newest Darling
 <ul>Karen Gondoly, COO, Leastream vào 24 tháng 9, 2015</ul>
 
 <ul>Bởi Karen Gondoly, COO của LeaStream</ul>
