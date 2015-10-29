@@ -34,4 +34,5 @@ Thứ 4, ngày 28 tháng 10
 <img src="http://i.imgur.com/UdiRZEl.png">
 
 Chúng tôi đang rất mong chờ bài trình bày về OpenStack với bạn tại quầy của chúng tôi hoặc một trong những phần trình bày trong ngày mai. Hãy nhớ rằng, để cập nhật thời gian chính xác cho sự kiện, hãy follow chúng tôi trên Twitter tại @RedHatCloud hoặc @RedHatNews. Chúng tôi cũng sẽ đăng bài tóm tắt ngày mai vào cuối ngày thứ 4 hàng tuần, vì vậy hãy để ý đến nhé! Hẹn gặp lại bạn vào một ngày thú vị khác tại Tokyo!
+
 Tạm biệt! (Sayōnara)
