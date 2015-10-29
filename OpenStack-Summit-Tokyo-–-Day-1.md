@@ -29,6 +29,7 @@ Trong phần trình bày của Intel, với nhan đề “Cloud for All: triển
 Không cần phải nói, thì ngày đầu lúc nào cũng bận rộn hơn, và cách mở đầu hội nghị thật tuyệt vời. Nếu bạn tham dự sự kiện này, hãy chắc rằng bạn dừng lại trước quầy của chúng tôi, tại P7 của hội trường triển lãm, xem một trong bốn demo của Red Hat Enterprise Linux OpenStack Platform và các sản phẩm liên quan và chọn cho mình một chiếc áo phông miễn phí nhé!
 
 Lịch trình cho ngày mai (Thứ 4) sẽ là một ngày khác với tràn ngập các phần phát biểu liên quan đến Red Hat. Để tiện theo dõi, hay xem bảng sau:
+
 Thứ 4, ngày 28 tháng 10
 
 <img src="http://i.imgur.com/UdiRZEl.png">
