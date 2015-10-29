@@ -17,3 +17,5 @@
 17. [Tokyo Superuser Awards Finalist: NTT Group](https://github.com/hocchudong/tong-hop-ops/wiki/Tokyo-Superuser-Awards-Finalist:-NTT-Group)
 18. [OpenStack Liberty (and enterprise readiness) has arrived](https://github.com/hocchudong/tong-hop-ops/wiki/OpenStack-Liberty-%28and-enterprise-readiness%29-has-arrived)
 19. [OpenStack Summit 2015 Day 2 Keynote](https://github.com/hocchudong/tong-hop-ops/wiki/OpenStack-Summit-2015-Day-2-Keynote)
+20. [A Container Stack for OpenStack (Part 1 of 2)](https://github.com/hocchudong/tong-hop-ops/wiki/A-Container-Stack-for-OpenStack-(Part-1-of-2))
+21. [A Container Stack for OpenStack (Part 2 of 2)](https://github.com/hocchudong/tong-hop-ops/wiki/A-Container-Stack-for-OpenStack-(Part-2-of-2))
