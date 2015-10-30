@@ -21,3 +21,4 @@
 21. [A Container Stack for OpenStack (Part 2 of 2)](https://github.com/hocchudong/tong-hop-ops/wiki/A-Container-Stack-for-OpenStack-(Part-2-of-2))
 22. [OpenStack Summit Tokyo – Day 1](https://github.com/hocchudong/tong-hop-ops/wiki/OpenStack-Summit-Tokyo-%E2%80%93-Day-1)
 23. [OpenStack Summit Tokyo – Day 2](https://github.com/hocchudong/tong-hop-ops/wiki/OpenStack-Summit-Tokyo-%E2%80%93-Day-2)
+24. [OpenStack Summit Tokyo – Day 3](https://github.com/hocchudong/tong-hop-ops/wiki/OpenStack-Summit-Tokyo-%E2%80%93-Day-3)
