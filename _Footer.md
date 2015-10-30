@@ -19,5 +19,5 @@
 19. [OpenStack Summit 2015 Day 2 Keynote](https://github.com/hocchudong/tong-hop-ops/wiki/OpenStack-Summit-2015-Day-2-Keynote)
 20. [A Container Stack for OpenStack (Part 1 of 2)](https://github.com/hocchudong/tong-hop-ops/wiki/A-Container-Stack-for-OpenStack-(Part-1-of-2))
 21. [A Container Stack for OpenStack (Part 2 of 2)](https://github.com/hocchudong/tong-hop-ops/wiki/A-Container-Stack-for-OpenStack-(Part-2-of-2))
-22. [ EditNew Page OpenStack Summit Tokyo – Day 1](https://github.com/hocchudong/tong-hop-ops/wiki/OpenStack-Summit-Tokyo-%E2%80%93-Day-1)
+22. [OpenStack Summit Tokyo – Day 1](https://github.com/hocchudong/tong-hop-ops/wiki/OpenStack-Summit-Tokyo-%E2%80%93-Day-1)
 23. [OpenStack Summit Tokyo – Day 2](https://github.com/hocchudong/tong-hop-ops/wiki/OpenStack-Summit-Tokyo-%E2%80%93-Day-2)
