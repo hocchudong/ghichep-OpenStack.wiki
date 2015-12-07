@@ -6,7 +6,7 @@ Link gốc bài : http://superuser.openstack.org/articles/what-building-legos-ca
 
 Nếu bạn muốn xây một ga tàu bên cạnh khu vui chơi cho trẻ em, cháy nổ là chuyện rất có thể xảy ra.
 
-Đối mặt với việc đó-không-phải-là-nơi-tôi-sống là một trong số những vấn đề được bàn luận trong buổi OpenStack Upstream Training gần đây, nơi mà 50 người tham gia được chia thành 2 nhóm để lắp ráp lego.
+Đối mặt với việc đó-không-phải-là-nơi-tôi-sống là một trong số những vấn đề được bàn luận trong buổi OpenStack Upstream Training gần đây, nơi mà 50 người tham gia được chia thành các nhóm để lắp ráp lego.
 
 Trong buổi đào tạo 2 người trước ở hội nghị Vancouver đã dạy cho những người mới đến nhiều công cụ để đóng góp code cho OpenStack, đảm bảo rằng họ biết về Gerrit từ Jenkins khi họ tham gia vào một cộng đồng gồm hơn 3300 nhà phát triển đến từ 250 công ty khác nhau trên toàn cầu. Ngày đầu tiên, họ chọn một bug thực tế để làm việc, lập ra một môi trường cho nhà phát triển, lấy tài khoản online cho các công cụ, ký cam kết đóng góp và tìm hiểu về chu kỳ phát triển luồng công việc.
 
