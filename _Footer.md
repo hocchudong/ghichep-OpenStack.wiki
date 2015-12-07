@@ -23,3 +23,4 @@
 23. [OpenStack Summit Tokyo – Day 1](https://github.com/hocchudong/tong-hop-ops/wiki/OpenStack-Summit-Tokyo-%E2%80%93-Day-1)
 24. [OpenStack Summit Tokyo – Day 2](https://github.com/hocchudong/tong-hop-ops/wiki/OpenStack-Summit-Tokyo-%E2%80%93-Day-2)
 25. [OpenStack Summit Tokyo – Day 3](https://github.com/hocchudong/tong-hop-ops/wiki/OpenStack-Summit-Tokyo-%E2%80%93-Day-3)
+26. [What building Legos can teach you about open source](https://github.com/hocchudong/tong-hop-ops/wiki/What-building-Legos-can-teach-you-about-open-source)
