@@ -1,4 +1,5 @@
 Bản dịch bài : What building Legos can teach you about open source 
+
 Link gốc bài : http://superuser.openstack.org/articles/what-building-legos-can-teach-you-about-open-source
 
 - - - 
