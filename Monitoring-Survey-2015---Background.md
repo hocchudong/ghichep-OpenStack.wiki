@@ -43,6 +43,7 @@ Khảo sát được tạo vào 15/6/2015 và đến tận 20/7/2015. Nó đư�
 Tổng cộng có 1116 phản hồi ( nhiều hơn một chút so với kết quả 1016 của năm ngoái ), về câu hỏi " những cái gì " thì là 884 ( 866 năm ngoái ). Trong phân tích của tôi, tôi đã xem xét hoàn chỉnh và lấy một vài phản hồi để đánh giá.
 
 Tôi sẽ một lần nữa phân tích lại từng phần trong khảo sát theo chuỗi của danh sách, bắt đầu từ demographics của người phản hồi. Một lần nữa tôi sẽ đăng lên phân tích của mình. Tôi sẽ để dữ liệu nguồn của mình sẵn sàng cho những ai muốn sử dụn chúng.
+
 Post : 
 <li>Background</li>
 <li>Demographics</li>
