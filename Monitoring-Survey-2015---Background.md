@@ -1,3 +1,7 @@
+Bản dịch bài: "Editing Monitoring Survey 2015 Background"
+
+Link gốc: http://kartar.net/2015/08/monitoring-survey-2015---background/
+- - - 
 Khảo sát về vấn đề Giám sát năm 2015 - Background
 
 Gần đây tôi có làm một khảo sát nhỏ về vấn đề Giám sát. Tôi cũng có một khảo sát tương tự vào năm ngoái và tôi quyết định xem kết quả thay đổi như thế nào. Nếu như cảm thấy việc này có hiệu quả thì tôi sẽ tiếp tục làm nó vào năm tiếp theo.
