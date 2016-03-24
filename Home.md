@@ -1,5 +1,5 @@
 ### Table of contents
-1. [[Overview]]
+1. [[Cài đặt OpenStack Mitaka]]
 5. [[Installation]]
   - [[Grafana 1.9.x|Installation#grafana-19x]]
   - [[Grafana 2.x.x|Installation#grafana-20x]]
