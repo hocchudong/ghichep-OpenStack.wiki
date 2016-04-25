@@ -45,16 +45,17 @@ Hiện nay, các gói PHP của Ubuntu phiên bản 16.04, được mặc địn
 Xem thêm “Getting Ready for PHP 7” (Nhập môn PHPn7) và hướng dẫn chính thức về cách thức di chuyển PHP để biết về danh sách cụ thể các thay đổi.
 ###Python 3.5
 Ubuntu phiên bản 16.04 mặc định đi kèm Python 3.5.1 được cài đặt như là python3 nhị nhân. Python 2 vẫn có thể cài đặt bằng cách sử dụng gói lệnh python:
-sudo apt-get install python
+`sudo apt-get install python`
 
 Đối với những mã hiện có mà vẫn chưa được chuyển tiếp thì đây có thể là gói lệnh cần thiết.
 Người dùng của bộ soạn thảo Vim nên lưu ý rằng cấu trúc mặc định của Vim hiện sử dụng phiên bản Python 3, điều này có thể phá vỡ các plugin dựa trên nền tảng Python2.
 ##KẾT LUẬN
 Mặc dù hướng dẫn này chưa đầy đủ, nó có thể mang lại cho người dùng một ý niệm chung về những thay đổi chính và những tính năng mới của Ubuntu phiên bản 16.04.
 Cách an toàn nhất để chuyển đổi sang một phiên bản mới thường là cài đặt lại từ đầu phiên bản, cấu hình các dịch vụ đồng thời cẩn thận kiểm tra trong quá trình cài đặt, và di chuyển ứng dụng hoặc dữ liệu người dùng trong một bước riêng biệt. Đối với một số cấu hình phố biển, người dùng có thể sẽ muốn đọc thêm một số tài liệu sau:
-•	Initial Server Setup with Ubuntu 16.04 (Cài đặt máy chủ với Ubuntu 16.04)
-•	How to Add and Delete Users on Ubuntu 16.04 (Cách thêm và xóa người dùng trên Ubuntu 16.04)
-•	How To Install Linux, Apache, MySQL, PHP (LAMP) stack on Ubuntu 16.04 (Cách cài đặt nhóm Linux, Apache, MySQL, PHP (LAMP)  trên Ubuntu 16.04)
-•	How to Install Nginx on Ubuntu 16.04 (Cách cài đặt Nginx trên Ubuntu 16.04)
-•	How to Install Linux, Nginx, MySQL, PHP (LAMP stack) in Ubuntu 16.04 ( Cách cài đặt Linux, Nginx, MySQL, PHP (LAMP stack) trên Ubuntu 16.04
+ - Initial Server Setup with Ubuntu 16.04 (Cài đặt máy chủ với Ubuntu 16.04)
+ - How to Add and Delete Users on Ubuntu 16.04 (Cách thêm và xóa người dùng trên Ubuntu 16.04)
+ - How To Install Linux, Apache, MySQL, PHP (LAMP) stack on Ubuntu 16.04 (Cách cài đặt nhóm Linux, Apache, MySQL, PHP (LAMP)  trên Ubuntu 16.04)
+ - How to Install Nginx on Ubuntu 16.04 (Cách cài đặt Nginx trên Ubuntu 16.04)
+ - How to Install Linux, Nginx, MySQL, PHP (LAMP stack) in Ubuntu 16.04 ( Cách cài đặt Linux, Nginx, MySQL, PHP (LAMP stack) trên Ubuntu 16.04
+
 Người dùng cũng có thể tìm đọc “How to Upgrade to Ubuntu 16.04 LTS” (Cách nâng cấp Ubuntu 16.04 LTS) để biết thêm chi tiết về quá trình nâng cấp một hệ thống hiện có.
