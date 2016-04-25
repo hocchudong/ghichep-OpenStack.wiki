@@ -45,6 +45,7 @@ Hiện nay, các gói PHP của Ubuntu phiên bản 16.04, được mặc địn
 Xem thêm “Getting Ready for PHP 7” (Nhập môn PHPn7) và hướng dẫn chính thức về cách thức di chuyển PHP để biết về danh sách cụ thể các thay đổi.
 ###Python 3.5
 Ubuntu phiên bản 16.04 mặc định đi kèm Python 3.5.1 được cài đặt như là python3 nhị nhân. Python 2 vẫn có thể cài đặt bằng cách sử dụng gói lệnh python:
+
 `sudo apt-get install python`
 
 Đối với những mã hiện có mà vẫn chưa được chuyển tiếp thì đây có thể là gói lệnh cần thiết.
