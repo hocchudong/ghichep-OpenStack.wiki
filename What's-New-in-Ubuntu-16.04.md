@@ -1,4 +1,4 @@
-Bản dịch bài: "Being an OpenStack PTL"
+Bản dịch bài: "What's New in Ubuntu 16.04"
 
 Link gốc: https://www.digitalocean.com/community/tutorials/what-s-new-in-ubuntu-16-04
 - - - 
