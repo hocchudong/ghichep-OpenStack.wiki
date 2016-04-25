@@ -33,3 +33,4 @@ Phụ lục các bài tham khảo
 31. [Why Red Hat Acquired Ansible](https://github.com/hocchudong/tong-hop-ops/wiki/Why-Red-Hat-Acquired-Ansible)
 32. [Zabbix Distribute Monitoring](https://github.com/hocchudong/tong-hop-ops/wiki/Zabbix-Distribute-Monitoring)
 33. [Monitoring Survey 2015 Background](https://github.com/hocchudong/tong-hop-ops/wiki/Monitoring-Survey-2015---Background)
+34. [What's New in Ubuntu 16.04](https://github.com/hocchudong/tong-hop-ops/wiki/What's-New-in-Ubuntu-16.04)
